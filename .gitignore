@@ -1,0 +1,10 @@
+backend/target/
+backend/.mvn/
+backend/*.iml
+frontend/node_modules/
+frontend/dist/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
